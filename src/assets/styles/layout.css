@@ -1,0 +1,35 @@
+@layer components {
+    .main__container{
+        @apply max-w-screen-xl grid grid-cols-12 mt-16 mx-auto gap-2 items-start relative;
+    }
+
+    .left__sidebar{
+        @apply col-span-2;
+    }
+
+    .main__content{
+        @apply col-span-8 overflow-scroll space-y-4;
+    }
+
+    .right__sidebar{
+        @apply col-span-2;
+    }
+
+    .left__sidebar__links, 
+    .right__sidebar__links{
+        @apply space-y-4;   
+    }
+
+    .left__sidebar,
+    .right__sidebar{
+        @apply bg-brand-black-light border border-card-border rounded-xl space-y-4 p-4 sticky h-fit top-16;
+    }
+
+
+
+    .left__sidebar,
+    .right__sidebar,
+    .main__content{
+    }
+   
+}

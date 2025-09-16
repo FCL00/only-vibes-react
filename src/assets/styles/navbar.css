@@ -1,0 +1,25 @@
+@layer components {
+  .navbar {
+    @apply fixed top-0 px-4 py-2 w-full z-50 border-b border-brand-black-light bg-brand-black;
+  }
+
+  .navbar__container {
+    @apply max-w-screen-xl flex items-center justify-between mx-auto space-x-4;
+  }
+
+  .navbar__brand {
+    @apply text-2xl font-semibold;
+  }
+
+  .navbar__search-bar{
+    @apply text-white;
+  }
+
+  .navbar__cta {
+    @apply cursor-pointer h-8 px-3 text-sm;
+  }
+}
+
+@layer utilities {
+  
+}
